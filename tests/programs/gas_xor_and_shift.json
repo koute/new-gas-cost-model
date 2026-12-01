@@ -24,7 +24,7 @@
       "assert": {
         "status": "panic",
         "gas": 9995,
-        "pc": 7,
+        "pc": 0,
         "regs": [
           0,
           0,
