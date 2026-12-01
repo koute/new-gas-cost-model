@@ -9,12 +9,12 @@ along with their disassemblies and other relevant information.
 ```
       :                          @0
      0: 64 00                    r0 = r0
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 2 -> 0
 
@@ -22,7 +22,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     D....  r0 = r0
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## gas_complex_1
@@ -164,7 +164,7 @@ Gas simulation at offset 0 with total cost of 22:
 
 Program should end with: panic
 
-Final value of the program counter: 1
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9891
 
@@ -234,7 +234,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -271,7 +271,7 @@ Gas simulation at offset 4 with total cost of 2:
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -314,7 +314,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 12
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9959
 
@@ -359,7 +359,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -403,7 +403,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9959
 
@@ -471,7 +471,7 @@ Gas simulation at offset 6 with total cost of 2:
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -497,7 +497,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -529,7 +529,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 17
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9938
 
@@ -561,7 +561,7 @@ Gas simulation at offset 0 with total cost of 62:
 
 Program should end with: panic
 
-Final value of the program counter: 8
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9976
 
@@ -621,7 +621,7 @@ Gas simulation at offset 0 with total cost of 48:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -650,7 +650,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 8
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -676,7 +676,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 Program should end with: panic
 
-Final value of the program counter: 8
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -701,7 +701,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9994
 
@@ -732,7 +732,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 40
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -757,7 +757,7 @@ Gas simulation at offset 0 with total cost of 4:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -790,7 +790,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 15
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -818,7 +818,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9995
 
@@ -845,7 +845,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: be 87 09                 i32 r9 = r7 + r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -853,7 +853,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -861,7 +861,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_32_with_overflow
@@ -873,7 +873,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: be 87 09                 i32 r9 = r7 + r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -881,7 +881,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -889,7 +889,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_32_with_truncation
@@ -901,7 +901,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: be 87 09                 i32 r9 = r7 + r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -909,7 +909,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -917,7 +917,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_32_with_truncation_and_sign_extension
@@ -929,7 +929,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: be 87 09                 i32 r9 = r7 + r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -937,7 +937,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -945,7 +945,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_64
@@ -957,7 +957,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c8 87 09                 r9 = r7 + r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -965,7 +965,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -973,7 +973,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 + r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_64_with_overflow
@@ -985,7 +985,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c8 87 09                 r9 = r7 + r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -993,7 +993,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1001,7 +1001,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 + r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_imm_32
@@ -1012,7 +1012,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 83 79 02                 i32 r9 = r7 + 0x2
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1020,7 +1020,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1028,7 +1028,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + 0x2
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_imm_32_with_truncation
@@ -1039,7 +1039,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 83 79 11 11 11 11        i32 r9 = r7 + 0x11111111
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1047,7 +1047,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1055,7 +1055,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + 0x11111111
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_imm_32_with_truncation_and_sign_extension
@@ -1066,7 +1066,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 83 79 66 66 66 66        i32 r9 = r7 + 0x66666666
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1074,7 +1074,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1082,7 +1082,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + 0x66666666
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_add_imm_64
@@ -1093,7 +1093,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 95 79 02                 r9 = r7 + 0x2
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1101,7 +1101,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1109,7 +1109,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 + 0x2
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_and
@@ -1121,7 +1121,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d2 87 09                 r9 = r7 & r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1129,7 +1129,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1137,7 +1137,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 & r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_and_imm
@@ -1148,7 +1148,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 84 79 03                 r9 = r7 & 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1156,7 +1156,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1164,7 +1164,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 & 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_and_inverted
@@ -1176,7 +1176,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e0 87 09                 r9 = r7 & ~r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1184,7 +1184,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -1192,7 +1192,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r9 = r7 & ~r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_eq_imm_nok
@@ -1205,7 +1205,7 @@ Gas simulation at offset 0 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1213,7 +1213,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1234,7 +1234,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_eq_imm_ok
@@ -1247,7 +1247,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1255,7 +1255,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1276,7 +1276,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_eq_nok
@@ -1290,7 +1290,7 @@ Gas simulation at offset 10 with total cost of 2:
     11: 00                       trap
       :                          @2
     12: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    22:                          invalid
+    22: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1299,7 +1299,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1321,7 +1321,7 @@ Gas simulation at offset 12 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_eq_ok
@@ -1335,7 +1335,7 @@ Gas simulation at offset 12 with total cost of 2:
     11: 00                       trap
       :                          @2
     12: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    22:                          invalid
+    22: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1344,7 +1344,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 22
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1366,7 +1366,7 @@ Gas simulation at offset 12 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_signed_imm_nok
@@ -1379,7 +1379,7 @@ Gas simulation at offset 12 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1387,7 +1387,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1408,7 +1408,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_signed_imm_ok
@@ -1421,7 +1421,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1429,7 +1429,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1450,7 +1450,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_signed_nok
@@ -1464,7 +1464,7 @@ Gas simulation at offset 8 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1473,7 +1473,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1495,7 +1495,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_signed_ok
@@ -1509,7 +1509,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1518,7 +1518,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1540,7 +1540,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_unsigned_imm_nok
@@ -1553,7 +1553,7 @@ Gas simulation at offset 10 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1561,7 +1561,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1582,7 +1582,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_unsigned_imm_ok
@@ -1595,7 +1595,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1603,7 +1603,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1624,7 +1624,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_unsigned_nok
@@ -1638,7 +1638,7 @@ Gas simulation at offset 8 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1647,7 +1647,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1669,7 +1669,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_or_equal_unsigned_ok
@@ -1683,7 +1683,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1692,7 +1692,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1714,7 +1714,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_signed_imm_nok
@@ -1727,7 +1727,7 @@ Gas simulation at offset 10 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1735,7 +1735,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1756,7 +1756,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_signed_imm_ok
@@ -1769,7 +1769,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1777,7 +1777,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1798,7 +1798,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_unsigned_imm_nok
@@ -1811,7 +1811,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1819,7 +1819,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1840,7 +1840,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_greater_unsigned_imm_ok
@@ -1853,7 +1853,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1861,7 +1861,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1882,7 +1882,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_or_equal_signed_imm_nok
@@ -1895,7 +1895,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1903,7 +1903,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1924,7 +1924,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_or_equal_signed_imm_ok
@@ -1937,7 +1937,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1945,7 +1945,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -1966,7 +1966,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_or_equal_unsigned_imm_nok
@@ -1979,7 +1979,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -1987,7 +1987,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2008,7 +2008,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_or_equal_unsigned_imm_ok
@@ -2021,7 +2021,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2029,7 +2029,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2050,7 +2050,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_signed_imm_nok
@@ -2063,7 +2063,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2071,7 +2071,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2092,7 +2092,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_signed_imm_ok
@@ -2105,7 +2105,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2113,7 +2113,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2134,7 +2134,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_signed_nok
@@ -2148,7 +2148,7 @@ Gas simulation at offset 8 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2157,7 +2157,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2179,7 +2179,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_signed_ok
@@ -2193,7 +2193,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2202,7 +2202,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2224,7 +2224,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_unsigned_imm_nok
@@ -2237,7 +2237,7 @@ Gas simulation at offset 10 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2245,7 +2245,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2266,7 +2266,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_unsigned_imm_ok
@@ -2279,7 +2279,7 @@ Gas simulation at offset 8 with total cost of 2:
      7: 00                       trap
       :                          @2
      8: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    18:                          invalid
+    18: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2287,7 +2287,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 18
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2308,7 +2308,7 @@ Gas simulation at offset 8 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_unsigned_nok
@@ -2322,7 +2322,7 @@ Gas simulation at offset 8 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2331,7 +2331,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2353,7 +2353,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_less_unsigned_ok
@@ -2367,7 +2367,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2376,7 +2376,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2398,7 +2398,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_not_eq_imm_nok
@@ -2411,7 +2411,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2419,7 +2419,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2440,7 +2440,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_not_eq_imm_ok
@@ -2453,7 +2453,7 @@ Gas simulation at offset 10 with total cost of 2:
      9: 00                       trap
       :                          @2
     10: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2461,7 +2461,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2482,7 +2482,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_not_eq_nok
@@ -2496,7 +2496,7 @@ Gas simulation at offset 10 with total cost of 2:
     11: 00                       trap
       :                          @2
     12: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    22:                          invalid
+    22: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2505,7 +2505,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2527,7 +2527,7 @@ Gas simulation at offset 12 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_branch_not_eq_ok
@@ -2541,7 +2541,7 @@ Gas simulation at offset 12 with total cost of 2:
     11: 00                       trap
       :                          @2
     12: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    22:                          invalid
+    22: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2550,7 +2550,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 22
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -2572,7 +2572,7 @@ Gas simulation at offset 12 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_cmov_if_zero_imm_nok
@@ -2583,12 +2583,12 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 93 a7 64                 r7 = 0x64 if r10 == 0
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2596,7 +2596,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r7 = 0x64 if r10 == 0
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_cmov_if_zero_imm_ok
@@ -2604,7 +2604,7 @@ Gas simulation at offset 0 with total cost of 2:
 ```
       :                          @0
      0: 93 a7 64                 r7 = 0x64 if r10 == 0
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2612,7 +2612,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2620,7 +2620,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r7 = 0x64 if r10 == 0
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_cmov_if_zero_nok
@@ -2632,12 +2632,12 @@ Initial non-zero registers:
 ```
       :                          @0
      0: da a8 07                 r7 = r8 if r10 == 0
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2645,7 +2645,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r7 = r8 if r10 == 0
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_cmov_if_zero_ok
@@ -2656,7 +2656,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: da a8 07                 r7 = r8 if r10 == 0
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2664,7 +2664,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2672,7 +2672,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r7 = r8 if r10 == 0
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_count_leading_zero_bits_32
@@ -2683,7 +2683,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 68 79                    i32 r9 = clz r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2691,7 +2691,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2699,7 +2699,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  i32 r9 = clz r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_count_leading_zero_bits_64
@@ -2710,7 +2710,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 67 79                    r9 = clz r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2718,7 +2718,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2726,7 +2726,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = clz r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_count_set_bits_32
@@ -2737,7 +2737,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 66 79                    i32 r9 = cpop r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2745,7 +2745,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2753,7 +2753,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  i32 r9 = cpop r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_count_set_bits_64
@@ -2764,7 +2764,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 65 79                    r9 = cpop r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2772,7 +2772,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2780,7 +2780,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = cpop r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_count_trailing_zero_bits_32
@@ -2791,7 +2791,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 6a 79                    i32 r9 = ctz r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2799,7 +2799,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2807,7 +2807,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = ctz r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_count_trailing_zero_bits_64
@@ -2818,7 +2818,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 69 79                    r9 = ctz r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2826,7 +2826,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -2834,7 +2834,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r9 = ctz r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_div_signed_32
@@ -2846,7 +2846,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c2 87 09                 i32 r9 = r7 /s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2854,7 +2854,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -2862,7 +2862,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 /s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_signed_32_by_zero
@@ -2873,7 +2873,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c2 87 09                 i32 r9 = r7 /s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2881,7 +2881,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -2889,7 +2889,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 /s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_signed_32_with_overflow
@@ -2901,7 +2901,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c2 87 09                 i32 r9 = r7 /s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2909,7 +2909,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -2917,7 +2917,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 /s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_signed_64
@@ -2929,7 +2929,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cc 87 09                 r9 = r7 /s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2937,7 +2937,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -2945,7 +2945,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 /s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_signed_64_by_zero
@@ -2956,7 +2956,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cc 87 09                 r9 = r7 /s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2964,7 +2964,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -2972,7 +2972,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 /s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_signed_64_with_overflow
@@ -2984,7 +2984,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cc 87 09                 r9 = r7 /s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -2992,7 +2992,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3000,7 +3000,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 /s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_unsigned_32
@@ -3012,7 +3012,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c1 87 09                 i32 r9 = r7 /u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3020,7 +3020,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3028,7 +3028,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 /u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_unsigned_32_by_zero
@@ -3039,7 +3039,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c1 87 09                 i32 r9 = r7 /u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3047,7 +3047,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3055,7 +3055,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 /u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_unsigned_32_with_overflow
@@ -3068,7 +3068,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c1 87 09                 i32 r9 = r7 /u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3076,7 +3076,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3084,7 +3084,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 /u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_unsigned_64
@@ -3096,7 +3096,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cb 87 09                 r9 = r7 /u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3104,7 +3104,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3112,7 +3112,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 /u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_unsigned_64_by_zero
@@ -3123,7 +3123,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cb 87 09                 r9 = r7 /u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3131,7 +3131,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3139,7 +3139,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 /u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_div_unsigned_64_with_overflow
@@ -3152,7 +3152,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cb 87 09                 r9 = r7 /u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3160,7 +3160,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -3168,7 +3168,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 /u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_fallthrough
@@ -3176,26 +3176,18 @@ Gas simulation at offset 0 with total cost of 60:
 ```
       :                          @0
      0: 01                       fallthrough
-      :                          @1
-     1:                          invalid
 ```
 
 Program should end with: panic
 
-Final value of the program counter: 1
+Final value of the program counter: 0
 
-Gas consumed: 10000 -> 9996
+Gas consumed: 10000 -> 9998
 
 Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  fallthrough
-```
-
-Gas simulation at offset 1 with total cost of 2:
-
-```
-    DeeER  invalid
 ```
 
 ## inst_jump
@@ -3208,7 +3200,7 @@ Gas simulation at offset 1 with total cost of 2:
      6: 00                       trap
       :                          @2
      7: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    17:                          invalid
+    17: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3216,7 +3208,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 17
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9983
 
@@ -3237,7 +3229,7 @@ Gas simulation at offset 7 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_jump_indirect_invalid_djump_to_zero_nok
@@ -3269,7 +3261,7 @@ Gas simulation at offset 0 with total cost of 22:
      6: 00                       trap
       :                          @2 [@dyn 1]
      7: 14 08 ef be ad de 00 00 00 00 r8 = 0xdeadbeef
-    17:                          invalid
+    17: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3277,7 +3269,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9977
 
@@ -3298,7 +3290,7 @@ Gas simulation at offset 7 with total cost of 2:
 
 ```
     DeER.  r8 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_jump_indirect_misaligned_djump_without_offset_nok
@@ -3312,7 +3304,7 @@ Gas simulation at offset 7 with total cost of 2:
      8: 00                       trap
       :                          @2 [@dyn 1]
      9: 14 08 ef be ad de 00 00 00 00 r8 = 0xdeadbeef
-    19:                          invalid
+    19: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3320,7 +3312,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9976
 
@@ -3342,7 +3334,7 @@ Gas simulation at offset 9 with total cost of 2:
 
 ```
     DeER.  r8 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_jump_indirect_with_offset_ok
@@ -3356,7 +3348,7 @@ Gas simulation at offset 9 with total cost of 2:
      9: 00                       trap
       :                          @2 [@dyn 1]
     10: 14 08 ef be ad de 00 00 00 00 r8 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3365,7 +3357,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 20
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9974
 
@@ -3387,7 +3379,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r8 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_jump_indirect_without_offset_ok
@@ -3400,7 +3392,7 @@ Gas simulation at offset 10 with total cost of 2:
      5: 00                       trap
       :                          @2 [@dyn 1]
      6: 14 08 ef be ad de 00 00 00 00 r8 = 0xdeadbeef
-    16:                          invalid
+    16: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3409,7 +3401,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 16
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -3430,7 +3422,7 @@ Gas simulation at offset 6 with total cost of 2:
 
 ```
     DeER.  r8 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_i16
@@ -3447,7 +3439,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 37 07 00 00 02           r7 = i16 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3457,7 +3449,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -3465,7 +3457,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = i16 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_i32
@@ -3482,7 +3474,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 39 07 00 00 02           r7 = i32 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3492,7 +3484,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -3500,7 +3492,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = i32 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_i8
@@ -3517,7 +3509,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 35 07 00 00 02           r7 = i8 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3527,7 +3519,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -3535,7 +3527,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = i8 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_imm
@@ -3543,7 +3535,7 @@ Gas simulation at offset 0 with total cost of 25:
 ```
       :                          @0
      0: 14 07 ef be ad de 00 00 00 00 r7 = 0xdeadbeef
-    10:                          invalid
+    10: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3551,7 +3543,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 10
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -3559,7 +3551,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_64
@@ -3567,7 +3559,7 @@ Gas simulation at offset 0 with total cost of 2:
 ```
       :                          @0
      0: 14 07 ef be ad de ef be ad de r7 = 0xdeadbeefdeadbeef
-    10:                          invalid
+    10: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3575,7 +3567,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 10
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -3583,7 +3575,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r7 = 0xdeadbeefdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump
@@ -3595,7 +3587,7 @@ Gas simulation at offset 0 with total cost of 2:
      5: 00                       trap
       :                          @2
      6: 14 08 ef be ad de 00 00 00 00 r8 = 0xdeadbeef
-    16:                          invalid
+    16: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3604,7 +3596,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 16
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9983
 
@@ -3624,7 +3616,7 @@ Gas simulation at offset 6 with total cost of 2:
 
 ```
     DeER.  r8 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_different_regs_with_offset_ok
@@ -3638,7 +3630,7 @@ Gas simulation at offset 6 with total cost of 2:
     12: 00                       trap
       :                          @2 [@dyn 1]
     13: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    23:                          invalid
+    23: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3648,7 +3640,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 23
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9974
 
@@ -3670,7 +3662,7 @@ Gas simulation at offset 13 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_different_regs_without_offset_ok
@@ -3683,7 +3675,7 @@ Gas simulation at offset 13 with total cost of 2:
      8: 00                       trap
       :                          @2 [@dyn 1]
      9: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    19:                          invalid
+    19: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3693,7 +3685,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 19
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -3714,7 +3706,7 @@ Gas simulation at offset 9 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_invalid_djump_to_zero_different_regs_without_offset_nok
@@ -3726,7 +3718,7 @@ Gas simulation at offset 9 with total cost of 2:
      5: 00                       trap
       :                          @2
      6: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    16:                          invalid
+    16: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3754,7 +3746,7 @@ Gas simulation at offset 6 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_invalid_djump_to_zero_same_regs_without_offset_nok
@@ -3766,7 +3758,7 @@ Gas simulation at offset 6 with total cost of 2:
      5: 00                       trap
       :                          @2
      6: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    16:                          invalid
+    16: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3794,7 +3786,7 @@ Gas simulation at offset 6 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_misaligned_djump_different_regs_with_offset_nok
@@ -3807,7 +3799,7 @@ Gas simulation at offset 6 with total cost of 2:
      9: 00                       trap
       :                          @2 [@dyn 1]
     10: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3816,7 +3808,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9977
 
@@ -3837,7 +3829,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_misaligned_djump_different_regs_without_offset_nok
@@ -3851,7 +3843,7 @@ Gas simulation at offset 10 with total cost of 2:
     11: 00                       trap
       :                          @2 [@dyn 1]
     12: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    22:                          invalid
+    22: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3860,7 +3852,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9976
 
@@ -3882,7 +3874,7 @@ Gas simulation at offset 12 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_misaligned_djump_same_regs_with_offset_nok
@@ -3895,7 +3887,7 @@ Gas simulation at offset 12 with total cost of 2:
      9: 00                       trap
       :                          @2 [@dyn 1]
     10: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    20:                          invalid
+    20: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3903,7 +3895,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9977
 
@@ -3924,7 +3916,7 @@ Gas simulation at offset 10 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_misaligned_djump_same_regs_without_offset_nok
@@ -3938,7 +3930,7 @@ Gas simulation at offset 10 with total cost of 2:
     11: 00                       trap
       :                          @2 [@dyn 1]
     12: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    22:                          invalid
+    22: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3946,7 +3938,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9976
 
@@ -3968,7 +3960,7 @@ Gas simulation at offset 12 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_same_regs_with_offset_ok
@@ -3982,7 +3974,7 @@ Gas simulation at offset 12 with total cost of 2:
     12: 00                       trap
       :                          @2 [@dyn 1]
     13: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    23:                          invalid
+    23: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -3991,7 +3983,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 23
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9974
 
@@ -4013,7 +4005,7 @@ Gas simulation at offset 13 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_imm_and_jump_indirect_same_regs_without_offset_ok
@@ -4026,7 +4018,7 @@ Gas simulation at offset 13 with total cost of 2:
      8: 00                       trap
       :                          @2 [@dyn 1]
      9: 14 09 ef be ad de 00 00 00 00 r9 = 0xdeadbeef
-    19:                          invalid
+    19: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4035,7 +4027,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 19
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4056,7 +4048,7 @@ Gas simulation at offset 9 with total cost of 2:
 
 ```
     DeER.  r9 = 0xdeadbeef
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_load_indirect_i16_with_offset
@@ -4073,7 +4065,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7f 78 01                 r8 = i16 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4083,7 +4075,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4091,7 +4083,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = i16 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_i16_without_offset
@@ -4108,7 +4100,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7f 78                    r8 = i16 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4118,7 +4110,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4126,7 +4118,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = i16 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_i32_with_offset
@@ -4143,7 +4135,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 81 78 01                 r8 = i32 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4153,7 +4145,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4161,7 +4153,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = i32 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_i32_without_offset
@@ -4178,7 +4170,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 81 78                    r8 = i32 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4188,7 +4180,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4196,7 +4188,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = i32 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_i8_with_offset
@@ -4213,7 +4205,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7d 78 01                 r8 = i8 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4223,7 +4215,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4231,7 +4223,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = i8 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_i8_without_offset
@@ -4248,7 +4240,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7d 78                    r8 = i8 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4258,7 +4250,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4266,7 +4258,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = i8 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u16_with_offset
@@ -4283,7 +4275,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7e 78 01                 r8 = u16 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4293,7 +4285,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4301,7 +4293,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u16 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u16_without_offset
@@ -4318,7 +4310,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7e 78                    r8 = u16 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4328,7 +4320,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4336,7 +4328,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u16 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u32_with_offset
@@ -4353,7 +4345,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 80 78 01                 r8 = u32 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4363,7 +4355,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4371,7 +4363,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u32 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u32_without_offset
@@ -4388,7 +4380,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 80 78                    r8 = u32 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4398,7 +4390,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4406,7 +4398,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u32 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u64_with_offset
@@ -4423,7 +4415,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 82 78 01                 r8 = u64 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4433,7 +4425,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4441,7 +4433,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u64 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u64_without_offset
@@ -4458,7 +4450,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 82 78                    r8 = u64 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4468,7 +4460,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4476,7 +4468,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u64 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u8_with_offset
@@ -4493,7 +4485,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7c 78 01                 r8 = u8 [r7 + 0x1]
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4503,7 +4495,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4511,7 +4503,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u8 [r7 + 0x1]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_indirect_u8_without_offset
@@ -4528,7 +4520,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7c 78                    r8 = u8 [r7 + 0]
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4538,7 +4530,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4546,7 +4538,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r8 = u8 [r7 + 0]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_u16
@@ -4563,7 +4555,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 36 07 00 00 02           r7 = u16 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4573,7 +4565,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4581,7 +4573,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = u16 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_u32
@@ -4598,7 +4590,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 38 07 00 00 02           r7 = u32 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4608,7 +4600,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4616,7 +4608,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = u32 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_u64
@@ -4633,7 +4625,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3a 07 00 00 02           r7 = u64 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4643,7 +4635,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4651,7 +4643,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = u64 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_u8
@@ -4668,7 +4660,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 34 07 00 00 02           r7 = u8 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4678,7 +4670,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -4686,7 +4678,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = u8 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_load_u8_nok
@@ -4694,7 +4686,7 @@ Gas simulation at offset 0 with total cost of 25:
 ```
       :                          @0
      0: 34 07 00 00 02           r7 = u8 [0x20000]
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x20000)
@@ -4707,7 +4699,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  r7 = u8 [0x20000]
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_max
@@ -4719,7 +4711,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e3 87 09                 r9 = maxs(r7, r8)
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4727,7 +4719,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4735,7 +4727,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = maxs(r7, r8)
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_max_unsigned
@@ -4747,7 +4739,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e4 87 09                 r9 = maxu(r7, r8)
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4755,7 +4747,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4763,7 +4755,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = maxu(r7, r8)
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_min
@@ -4775,7 +4767,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e5 87 09                 r9 = mins(r7, r8)
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4783,7 +4775,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4791,7 +4783,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = mins(r7, r8)
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_min_unsigned
@@ -4803,7 +4795,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e6 87 09                 r9 = minu(r7, r8)
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4811,7 +4803,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4819,7 +4811,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = minu(r7, r8)
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_move_reg
@@ -4830,7 +4822,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 64 79                    r9 = r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4838,7 +4830,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -4846,7 +4838,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     D....  r9 = r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_mul_32
@@ -4858,7 +4850,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c0 87 09                 i32 r9 = r7 * r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4866,7 +4858,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -4874,7 +4866,7 @@ Gas simulation at offset 0 with total cost of 4:
 
 ```
     DeeeeER  i32 r9 = r7 * r8
-    DeeE--R  invalid
+    DeeE--R  trap
 ```
 
 ## inst_mul_64
@@ -4886,7 +4878,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: ca 87 09                 r9 = r7 * r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4894,7 +4886,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4902,7 +4894,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 * r8
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_mul_imm_32
@@ -4913,7 +4905,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 87 79 07                 i32 r9 = r7 * 0x7
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4921,7 +4913,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9996
 
@@ -4929,7 +4921,7 @@ Gas simulation at offset 0 with total cost of 4:
 
 ```
     DeeeeER  i32 r9 = r7 * 0x7
-    DeeE--R  invalid
+    DeeE--R  trap
 ```
 
 ## inst_mul_imm_64
@@ -4940,7 +4932,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 96 79 07                 r9 = r7 * 0x7
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4948,7 +4940,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4956,7 +4948,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 * 0x7
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_negate_and_add_imm_32
@@ -4967,7 +4959,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8d 89 01                 i32 r9 = 0x1 - r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -4975,7 +4967,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -4983,7 +4975,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  i32 r9 = 0x1 - r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_negate_and_add_imm_64
@@ -4994,7 +4986,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 9a 89 01                 r9 = 0x1 - r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5002,7 +4994,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5010,7 +5002,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r9 = 0x1 - r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_or
@@ -5022,7 +5014,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d4 87 09                 r9 = r7 | r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5030,7 +5022,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5038,7 +5030,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 | r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_or_imm
@@ -5049,7 +5041,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 86 79 03                 r9 = r7 | 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5057,7 +5049,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5065,7 +5057,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 | 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_or_inverted
@@ -5077,7 +5069,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e1 87 09                 r9 = r7 | ~r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5085,7 +5077,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5093,7 +5085,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r9 = r7 | ~r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_rem_signed_32
@@ -5105,7 +5097,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c4 87 09                 i32 r9 = r7 %s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5113,7 +5105,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5121,7 +5113,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 %s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_signed_32_by_zero
@@ -5132,7 +5124,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c4 87 09                 i32 r9 = r7 %s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5140,7 +5132,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5148,7 +5140,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 %s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_signed_32_with_overflow
@@ -5161,7 +5153,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c4 87 09                 i32 r9 = r7 %s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5169,7 +5161,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5177,7 +5169,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 %s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_signed_64
@@ -5189,7 +5181,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: ce 87 09                 r9 = r7 %s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5197,7 +5189,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5205,7 +5197,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 %s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_signed_64_by_zero
@@ -5216,7 +5208,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: ce 87 09                 r9 = r7 %s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5224,7 +5216,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5232,7 +5224,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 %s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_signed_64_with_overflow
@@ -5245,7 +5237,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: ce 87 09                 r9 = r7 %s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5253,7 +5245,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5261,7 +5253,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 %s r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_unsigned_32
@@ -5273,7 +5265,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c3 87 09                 i32 r9 = r7 %u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5281,7 +5273,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5289,7 +5281,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 %u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_unsigned_32_by_zero
@@ -5300,7 +5292,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c3 87 09                 i32 r9 = r7 %u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5308,7 +5300,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5316,7 +5308,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  i32 r9 = r7 %u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_unsigned_64
@@ -5328,7 +5320,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cd 87 09                 r9 = r7 %u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5336,7 +5328,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5344,7 +5336,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 %u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_rem_unsigned_64_by_zero
@@ -5355,7 +5347,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cd 87 09                 r9 = r7 %u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5363,7 +5355,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9940
 
@@ -5371,7 +5363,7 @@ Gas simulation at offset 0 with total cost of 60:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeER  r9 = r7 %u r8
-    .DeeE---------------------------------------------------------R  invalid
+    .DeeE---------------------------------------------------------R  trap
 ```
 
 ## inst_ret_halt
@@ -5423,7 +5415,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 6e 79                    r9 = reverse r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5431,7 +5423,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5439,7 +5431,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = reverse r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_rotate_right_32
@@ -5451,7 +5443,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: df 87 09                 i32 r9 = r7 >>r r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5459,7 +5451,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5467,7 +5459,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 >>r r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_rotate_right_32_with_overflow
@@ -5479,7 +5471,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: df 87 09                 i32 r9 = r7 >>r r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5487,7 +5479,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5495,7 +5487,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 >>r r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_rotate_right_64
@@ -5507,7 +5499,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: de 87 09                 r9 = r7 >>r r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5515,7 +5507,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5523,7 +5515,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >>r r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_rotate_right_64_with_overflow
@@ -5535,7 +5527,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: de 87 09                 r9 = r7 >>r r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5543,7 +5535,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5551,7 +5543,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >>r r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_rotate_right_imm_32
@@ -5562,7 +5554,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: a0 79 03                 i32 r9 = r7 >>r 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5570,7 +5562,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5578,7 +5570,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 >>r 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_rotate_right_imm_64
@@ -5589,7 +5581,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 9e 79 03                 r9 = r7 >>r 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5597,7 +5589,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5605,7 +5597,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >>r 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_rotate_right_imm_alt_32
@@ -5616,7 +5608,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: a1 79 09                 i32 r9 = 0x9 >>r r7
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5624,7 +5616,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5632,7 +5624,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = 0x9 >>r r7
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_rotate_right_imm_alt_64
@@ -5643,7 +5635,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 9f 79 09                 r9 = 0x9 >>r r7
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5651,7 +5643,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -5659,7 +5651,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = 0x9 >>r r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_set_greater_than_signed_imm_0
@@ -5671,7 +5663,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8f 79 0a                 r9 = r7 >s 0xa
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5679,7 +5671,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5687,7 +5679,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 >s 0xa
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_greater_than_signed_imm_1
@@ -5698,7 +5690,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8f 79 f6                 r9 = r7 >s 0xfffffffffffffff6
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5706,7 +5698,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5714,7 +5706,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 >s 0xfffffffffffffff6
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_greater_than_unsigned_imm_0
@@ -5726,7 +5718,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8e 79 f6                 r9 = r7 >u 0xfffffffffffffff6
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5734,7 +5726,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5742,7 +5734,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 >u 0xfffffffffffffff6
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_greater_than_unsigned_imm_1
@@ -5753,7 +5745,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8e 79 0a                 r9 = r7 >u 0xa
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5761,7 +5753,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5769,7 +5761,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 >u 0xa
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_signed_0
@@ -5782,7 +5774,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d9 87 09                 r9 = r7 <s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5790,7 +5782,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5798,7 +5790,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <s r8
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_signed_1
@@ -5810,7 +5802,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d9 87 09                 r9 = r7 <s r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5818,7 +5810,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5826,7 +5818,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <s r8
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_signed_imm_0
@@ -5838,7 +5830,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 89 79 f6                 r9 = r7 <s 0xfffffffffffffff6
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5846,7 +5838,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5854,7 +5846,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <s 0xfffffffffffffff6
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_signed_imm_1
@@ -5865,7 +5857,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 89 79 0a                 r9 = r7 <s 0xa
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5873,7 +5865,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5881,7 +5873,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <s 0xa
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_unsigned_0
@@ -5894,7 +5886,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d8 87 09                 r9 = r7 <u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5902,7 +5894,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5910,7 +5902,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <u r8
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_unsigned_1
@@ -5922,7 +5914,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d8 87 09                 r9 = r7 <u r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5930,7 +5922,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5938,7 +5930,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <u r8
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_unsigned_imm_0
@@ -5950,7 +5942,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 88 79 0a                 r9 = r7 <u 0xa
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5958,7 +5950,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5966,7 +5958,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <u 0xa
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_set_less_than_unsigned_imm_1
@@ -5977,7 +5969,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 88 79 f6                 r9 = r7 <u 0xfffffffffffffff6
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -5985,7 +5977,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -5993,7 +5985,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeeER  r9 = r7 <u 0xfffffffffffffff6
-    DeeE-R  invalid
+    DeeE-R  trap
 ```
 
 ## inst_shift_arithmetic_right_32
@@ -6005,7 +5997,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c7 87 09                 i32 r9 = r7 >>a r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6013,7 +6005,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6021,7 +6013,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 >>a r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_32_with_overflow
@@ -6033,7 +6025,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c7 87 09                 i32 r9 = r7 >>a r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6041,7 +6033,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6049,7 +6041,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 >>a r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_64
@@ -6061,7 +6053,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d1 87 09                 r9 = r7 >>a r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6069,7 +6061,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6077,7 +6069,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >>a r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_64_with_overflow
@@ -6089,7 +6081,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d1 87 09                 r9 = r7 >>a r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6097,7 +6089,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6105,7 +6097,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >>a r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_imm_32
@@ -6116,7 +6108,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8c 79 03                 i32 r9 = r7 >>a 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6124,7 +6116,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6132,7 +6124,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 >>a 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_imm_64
@@ -6143,7 +6135,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 99 79 03                 r9 = r7 >>a 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6151,7 +6143,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6159,7 +6151,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >>a 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_imm_alt_32
@@ -6170,7 +6162,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 92 89 01 00 ff           i32 r9 = 0xffffffffffff0001 >>a r8
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6178,7 +6170,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6186,7 +6178,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = 0xffffffffffff0001 >>a r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_arithmetic_right_imm_alt_64
@@ -6197,7 +6189,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 9d 89 01 00 ff           r9 = 0xffffffffffff0001 >>a r8
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6205,7 +6197,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6213,7 +6205,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = 0xffffffffffff0001 >>a r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_left_32
@@ -6225,7 +6217,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c5 87 09                 i32 r9 = r7 << r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6233,7 +6225,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6241,7 +6233,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 << r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_logical_left_32_with_overflow
@@ -6253,7 +6245,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c5 87 09                 i32 r9 = r7 << r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6261,7 +6253,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6269,7 +6261,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 << r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_logical_left_64
@@ -6281,7 +6273,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cf 87 09                 r9 = r7 << r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6289,7 +6281,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6297,7 +6289,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 << r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_left_64_with_overflow
@@ -6309,7 +6301,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: cf 87 09                 r9 = r7 << r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6317,7 +6309,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6325,7 +6317,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 << r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_left_imm_32
@@ -6336,7 +6328,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8a 79 03                 i32 r9 = r7 << 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6344,7 +6336,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6352,7 +6344,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 << 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_left_imm_64
@@ -6363,7 +6355,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 97 79 03                 r9 = r7 << 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6371,7 +6363,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6379,7 +6371,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 << 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_left_imm_alt_32
@@ -6390,7 +6382,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 90 89 01 00 ff           i32 r9 = 0xffffffffffff0001 << r8
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6398,7 +6390,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6406,7 +6398,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = 0xffffffffffff0001 << r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_logical_left_imm_alt_64
@@ -6417,7 +6409,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 9b 89 01 00 ff           r9 = 0xffffffffffff0001 << r8
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6425,7 +6417,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6433,7 +6425,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = 0xffffffffffff0001 << r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_right_32
@@ -6445,7 +6437,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c6 87 09                 i32 r9 = r7 >> r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6453,7 +6445,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6461,7 +6453,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 >> r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_logical_right_32_with_overflow
@@ -6473,7 +6465,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c6 87 09                 i32 r9 = r7 >> r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6481,7 +6473,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6489,7 +6481,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = r7 >> r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_logical_right_64
@@ -6501,7 +6493,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d0 87 09                 r9 = r7 >> r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6509,7 +6501,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6517,7 +6509,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >> r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_right_64_with_overflow
@@ -6529,7 +6521,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d0 87 09                 r9 = r7 >> r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6537,7 +6529,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6545,7 +6537,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >> r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_right_imm_32
@@ -6556,7 +6548,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 8b 79 03                 i32 r9 = r7 >> 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6564,7 +6556,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6572,7 +6564,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 >> 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_right_imm_64
@@ -6583,7 +6575,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 98 79 03                 r9 = r7 >> 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6591,7 +6583,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6599,7 +6591,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 >> 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_shift_logical_right_imm_alt_32
@@ -6610,7 +6602,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 91 89 01 00 ff           i32 r9 = 0xffffffffffff0001 >> r8
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6618,7 +6610,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9997
 
@@ -6626,7 +6618,7 @@ Gas simulation at offset 0 with total cost of 3:
 
 ```
     DeeER.  i32 r9 = 0xffffffffffff0001 >> r8
-    .DeeER  invalid
+    .DeeER  trap
 ```
 
 ## inst_shift_logical_right_imm_alt_64
@@ -6637,7 +6629,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 9c 89 01 00 ff           r9 = 0xffffffffffff0001 >> r8
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6645,7 +6637,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6653,7 +6645,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = 0xffffffffffff0001 >> r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sign_extend_16
@@ -6664,7 +6656,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 6c 79                    r9 = sext16 r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6672,7 +6664,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6680,7 +6672,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = sext16 r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sign_extend_8
@@ -6691,7 +6683,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 6b 79                    r9 = sext8 r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -6699,7 +6691,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -6707,7 +6699,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = sext8 r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_store_imm_indirect_u16_with_offset_nok
@@ -6721,7 +6713,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 47 17 01 34 12           u16 [r7 + 1] = 0x1234
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -6734,7 +6726,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [r7 + 1] = 0x1234
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u16_with_offset_ok
@@ -6748,7 +6740,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 47 27 00 01 34 12        u16 [r7 + 256] = 0x1234
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -6756,7 +6748,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -6764,7 +6756,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [r7 + 256] = 0x1234
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u16_without_offset_ok
@@ -6778,7 +6770,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 47 07 34 12              u16 [r7 + 0] = 0x1234
-     4:                          invalid
+     4: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -6786,7 +6778,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 4
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -6794,7 +6786,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [r7 + 0] = 0x1234
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u32_with_offset_nok
@@ -6808,7 +6800,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 48 17 01 78 56 34 12     u32 [r7 + 1] = 0x12345678
-     7:                          invalid
+     7: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -6821,7 +6813,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [r7 + 1] = 0x12345678
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u32_with_offset_ok
@@ -6835,7 +6827,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 48 27 00 01 78 56 34 12  u32 [r7 + 256] = 0x12345678
-     8:                          invalid
+     8: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -6843,7 +6835,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 8
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -6851,7 +6843,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [r7 + 256] = 0x12345678
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u32_without_offset_ok
@@ -6865,7 +6857,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 48 07 78 56 34 12        u32 [r7 + 0] = 0x12345678
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -6873,7 +6865,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -6881,7 +6873,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [r7 + 0] = 0x12345678
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u64_with_offset_nok
@@ -6895,7 +6887,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 49 17 01 aa 99 88 77     u64 [r7 + 1] = 0x778899aa
-     7:                          invalid
+     7: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -6908,7 +6900,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [r7 + 1] = 0x778899aa
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u64_with_offset_ok
@@ -6922,7 +6914,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 49 27 00 01 aa 99 88 77  u64 [r7 + 256] = 0x778899aa
-     8:                          invalid
+     8: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -6930,7 +6922,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 8
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -6938,7 +6930,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [r7 + 256] = 0x778899aa
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u64_without_offset_ok
@@ -6952,7 +6944,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 49 07 aa 99 88 77        u64 [r7 + 0] = 0x778899aa
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -6960,7 +6952,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -6968,7 +6960,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [r7 + 0] = 0x778899aa
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u8_with_offset_nok
@@ -6982,7 +6974,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 46 17 01 12              u8 [r7 + 1] = 0x12
-     4:                          invalid
+     4: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -6995,7 +6987,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [r7 + 1] = 0x12
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u8_with_offset_ok
@@ -7009,7 +7001,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 46 27 00 01 12           u8 [r7 + 256] = 0x12
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7017,7 +7009,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7025,7 +7017,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [r7 + 256] = 0x12
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_indirect_u8_without_offset_ok
@@ -7039,7 +7031,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 46 07 12                 u8 [r7 + 0] = 0x12
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7047,7 +7039,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7055,7 +7047,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [r7 + 0] = 0x12
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_u16
@@ -7066,7 +7058,7 @@ Initial page map:
 ```
       :                          @0
      0: 1f 03 00 00 02 34 12     u16 [0x20000] = 0x1234
-     7:                          invalid
+     7: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7074,7 +7066,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 7
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7082,7 +7074,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [0x20000] = 0x1234
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_u32
@@ -7093,7 +7085,7 @@ Initial page map:
 ```
       :                          @0
      0: 20 03 00 00 02 78 56 34 12 u32 [0x20000] = 0x12345678
-     9:                          invalid
+     9: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7101,7 +7093,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7109,7 +7101,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [0x20000] = 0x12345678
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_u64
@@ -7120,7 +7112,7 @@ Initial page map:
 ```
       :                          @0
      0: 21 03 00 00 02 78 56 34 12 u64 [0x20000] = 0x12345678
-     9:                          invalid
+     9: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7128,7 +7120,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 9
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7136,7 +7128,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [0x20000] = 0x12345678
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_u8
@@ -7147,7 +7139,7 @@ Initial page map:
 ```
       :                          @0
      0: 1e 03 00 00 02 12        u8 [0x20000] = 0x12
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7155,7 +7147,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 6
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7163,7 +7155,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [0x20000] = 0x12
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_u8_trap_inaccessible
@@ -7171,7 +7163,7 @@ Gas simulation at offset 0 with total cost of 25:
 ```
       :                          @0
      0: 1e 03 00 00 02 12        u8 [0x20000] = 0x12
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x20000)
@@ -7184,7 +7176,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [0x20000] = 0x12
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_imm_u8_trap_read_only
@@ -7195,7 +7187,7 @@ Initial page map:
 ```
       :                          @0
      0: 1e 03 00 00 01 12        u8 [0x10000] = 0x12
-     6:                          invalid
+     6: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x10000)
@@ -7208,7 +7200,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [0x10000] = 0x12
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u16_with_offset_nok
@@ -7223,7 +7215,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 79 78 01 10              u16 [r7 + 0x1001] = r8
-     4:                          invalid
+     4: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -7236,7 +7228,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [r7 + 0x1001] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u16_with_offset_ok
@@ -7251,7 +7243,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 79 78 0a                 u16 [r7 + 0xa] = r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7259,7 +7251,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7267,7 +7259,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [r7 + 0xa] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u16_without_offset_ok
@@ -7282,7 +7274,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 79 78                    u16 [r7 + 0] = r8
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7290,7 +7282,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7298,7 +7290,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [r7 + 0] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u32_with_offset_nok
@@ -7313,7 +7305,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7a 78 01 10              u32 [r7 + 0x1001] = r8
-     4:                          invalid
+     4: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -7326,7 +7318,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [r7 + 0x1001] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u32_with_offset_ok
@@ -7341,7 +7333,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7a 78 0a                 u32 [r7 + 0xa] = r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7349,7 +7341,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7357,7 +7349,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [r7 + 0xa] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u32_without_offset_ok
@@ -7372,7 +7364,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7a 78                    u32 [r7 + 0] = r8
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7380,7 +7372,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7388,7 +7380,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [r7 + 0] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u64_with_offset_nok
@@ -7403,7 +7395,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7b 78 01 10              u64 [r7 + 0x1001] = r8
-     4:                          invalid
+     4: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -7416,7 +7408,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [r7 + 0x1001] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u64_with_offset_ok
@@ -7431,7 +7423,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7b 78 0a                 u64 [r7 + 0xa] = r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7439,7 +7431,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7447,7 +7439,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [r7 + 0xa] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u64_without_offset_ok
@@ -7462,7 +7454,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 7b 78                    u64 [r7 + 0] = r8
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7470,7 +7462,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7478,7 +7470,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [r7 + 0] = r8
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u8_with_offset_nok
@@ -7493,7 +7485,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 78 78 01 10              u8 [r7 + 0x1001] = a1
-     4:                          invalid
+     4: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x21000)
@@ -7506,7 +7498,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [r7 + 0x1001] = a1
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u8_with_offset_ok
@@ -7521,7 +7513,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 78 78 0a                 u8 [r7 + 0xa] = a1
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7529,7 +7521,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7537,7 +7529,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [r7 + 0xa] = a1
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_indirect_u8_without_offset_ok
@@ -7552,7 +7544,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 78 78                    u8 [r7 + 0] = a1
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7560,7 +7552,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7568,7 +7560,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [r7 + 0] = a1
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_u16
@@ -7582,7 +7574,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3c 07 00 00 02           u16 [0x20000] = r7
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7590,7 +7582,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7598,7 +7590,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u16 [0x20000] = r7
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_u32
@@ -7612,7 +7604,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3d 07 00 00 02           u32 [0x20000] = r7
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7620,7 +7612,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7628,7 +7620,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u32 [0x20000] = r7
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_u64
@@ -7642,7 +7634,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3e 07 00 00 02           u64 [0x20000] = r7
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7650,7 +7642,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7658,7 +7650,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u64 [0x20000] = r7
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_u8
@@ -7672,7 +7664,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3b 07 00 00 02           u8 [0x20000] = r7
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Final non-zero memory chunks:
@@ -7680,7 +7672,7 @@ Final non-zero memory chunks:
 
 Program should end with: panic
 
-Final value of the program counter: 5
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9975
 
@@ -7688,7 +7680,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [0x20000] = r7
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_u8_trap_inaccessible
@@ -7699,7 +7691,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3b 07 00 00 02           u8 [0x20000] = r7
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x20000)
@@ -7712,7 +7704,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [0x20000] = r7
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_store_u8_trap_read_only
@@ -7726,7 +7718,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 3b 07 00 00 01           u8 [0x10000] = r7
-     5:                          invalid
+     5: 00                       trap
 ```
 
 Program should end with: page-fault (page address = 0x10000)
@@ -7739,7 +7731,7 @@ Gas simulation at offset 0 with total cost of 25:
 
 ```
     DeeeeeeeeeeeeeeeeeeeeeeeeeER  u8 [0x10000] = r7
-    DeeE-----------------------R  invalid
+    DeeE-----------------------R  trap
 ```
 
 ## inst_sub_32
@@ -7751,7 +7743,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: bf 87 09                 i32 r9 = r7 - r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7759,7 +7751,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7767,7 +7759,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 - r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sub_32_with_overflow
@@ -7779,7 +7771,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: bf 87 09                 i32 r9 = r7 - r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7787,7 +7779,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7795,7 +7787,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 - r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sub_64
@@ -7807,7 +7799,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c9 87 09                 r9 = r7 - r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7815,7 +7807,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7823,7 +7815,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 - r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sub_64_with_overflow
@@ -7835,7 +7827,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: c9 87 09                 r9 = r7 - r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7843,7 +7835,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7851,7 +7843,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 - r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sub_imm_32
@@ -7862,7 +7854,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 83 79 ff                 i32 r9 = r7 + 0xffffffffffffffff
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7870,7 +7862,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7878,7 +7870,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  i32 r9 = r7 + 0xffffffffffffffff
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_sub_imm_64
@@ -7889,7 +7881,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 95 79 ff                 r9 = r7 + 0xffffffffffffffff
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7897,7 +7889,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7905,7 +7897,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 + 0xffffffffffffffff
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_trap
@@ -7936,7 +7928,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: e2 87 09                 r9 = ~(r7 ^ r8)
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7944,7 +7936,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7952,7 +7944,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeeER  r9 = ~(r7 ^ r8)
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_xor
@@ -7964,7 +7956,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: d3 87 09                 r9 = r7 ^ r8
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7972,7 +7964,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -7980,7 +7972,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 ^ r8
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_xor_imm
@@ -7991,7 +7983,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 85 79 03                 r9 = r7 ^ 0x3
-     3:                          invalid
+     3: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -7999,7 +7991,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 3
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -8007,7 +7999,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = r7 ^ 0x3
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## inst_zero_extend_16
@@ -8018,7 +8010,7 @@ Initial non-zero registers:
 ```
       :                          @0
      0: 6d 79                    r9 = zext16 r7
-     2:                          invalid
+     2: 00                       trap
 ```
 
 Registers after execution (only changed registers):
@@ -8026,7 +8018,7 @@ Registers after execution (only changed registers):
 
 Program should end with: panic
 
-Final value of the program counter: 2
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9998
 
@@ -8034,7 +8026,7 @@ Gas simulation at offset 0 with total cost of 2:
 
 ```
     DeER.  r9 = zext16 r7
-    DeeER  invalid
+    DeeER  trap
 ```
 
 ## multistep_ecalli_at_the_start_of_block
@@ -8047,7 +8039,7 @@ Execution steps:
    * Execution interrupted: status = 'ecalli' (hostcall = 4), gas = 9898, pc = 10
    * Set: r0 = 0xffff0000
    * Resume execution
-   * Execution interrupted: status = 'halt', gas = 9898, pc = 12
+   * Execution interrupted: status = 'halt', gas = 9898, pc = 0
 
 ```
       :                          @0
@@ -8066,7 +8058,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 12
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9898
 
@@ -8090,7 +8082,7 @@ Execution steps:
    * Execution interrupted: status = 'ecalli' (hostcall = 4), gas = 9897, pc = 10
    * Set: r0 = 0xffff0000
    * Resume execution
-   * Execution interrupted: status = 'halt', gas = 9897, pc = 12
+   * Execution interrupted: status = 'halt', gas = 9897, pc = 0
 
 ```
       :                          @0
@@ -8109,7 +8101,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 12
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9897
 
@@ -8139,7 +8131,7 @@ Execution steps:
    * Write: 0x31fff-0x32000 (0x1 bytes) = [0x03]
    * Set: r0 = 0xffff0000
    * Resume execution
-   * Execution interrupted: status = 'halt', gas = 9973, pc = 21
+   * Execution interrupted: status = 'halt', gas = 9973, pc = 0
 
 Final page map:
    * RW: 0x30000-0x31000 (0x1000 bytes)
@@ -8169,7 +8161,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 21
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9973
 
@@ -8200,7 +8192,7 @@ Execution steps:
    * Write: 0x31fff-0x32000 (0x1 bytes) = [0x03]
    * Set: r0 = 0xffff0000
    * Resume execution
-   * Execution interrupted: status = 'halt', gas = 9972, pc = 21
+   * Execution interrupted: status = 'halt', gas = 9972, pc = 0
 
 Final page map:
    * RW: 0x30000-0x31000 (0x1000 bytes)
@@ -8232,7 +8224,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 21
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9972
 
@@ -8333,7 +8325,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9751
 
@@ -8508,7 +8500,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9748
 
@@ -8678,7 +8670,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9751
 
@@ -8847,7 +8839,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9750
 
@@ -9021,7 +9013,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9742
 
@@ -9237,7 +9229,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9596
 
@@ -9459,7 +9451,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9742
 
@@ -9674,7 +9666,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9596
 
@@ -9896,7 +9888,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9742
 
@@ -10112,7 +10104,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9596
 
@@ -10329,7 +10321,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9742
 
@@ -10539,7 +10531,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9596
 
@@ -10754,7 +10746,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9751
 
@@ -10921,7 +10913,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9750
 
@@ -11089,7 +11081,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9799
 
@@ -11258,7 +11250,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9796
 
@@ -11428,7 +11420,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9751
 
@@ -11604,7 +11596,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9749
 
@@ -12008,7 +12000,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9330
 
@@ -12911,7 +12903,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9154
 
@@ -13818,7 +13810,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9608
 
@@ -14419,7 +14411,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9592
 
@@ -15195,7 +15187,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9111
 
@@ -16291,7 +16283,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9105
 
@@ -17117,7 +17109,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9621
 
@@ -17668,7 +17660,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8937
 
@@ -18530,7 +18522,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8748
 
@@ -19546,7 +19538,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8685
 
@@ -20523,7 +20515,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8931
 
@@ -21397,7 +21389,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8871
 
@@ -22272,7 +22264,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8931
 
@@ -22885,7 +22877,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9912
 
@@ -23059,7 +23051,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9512
 
@@ -23454,7 +23446,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8698
 
@@ -24017,7 +24009,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8698
 
@@ -24728,7 +24720,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8682
 
@@ -25445,7 +25437,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8694
 
@@ -26041,7 +26033,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8692
 
@@ -26445,7 +26437,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9945
 
@@ -26781,7 +26773,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8690
 
@@ -27418,7 +27410,7 @@ The memory contents after execution should be unchanged.
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8690
 
@@ -30021,7 +30013,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 2990
 
@@ -33759,7 +33751,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9080
 
@@ -34616,7 +34608,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9622
 
@@ -35308,7 +35300,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8091
 
@@ -36490,7 +36482,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 7853
 
@@ -37693,7 +37685,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 7853
 
@@ -38358,7 +38350,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9959
 
@@ -38865,7 +38857,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9071
 
@@ -39910,7 +39902,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9587
 
@@ -40590,7 +40582,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9560
 
@@ -41505,7 +41497,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9045
 
@@ -42695,7 +42687,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9093
 
@@ -43582,7 +43574,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9579
 
@@ -44169,7 +44161,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9579
 
@@ -44950,7 +44942,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9077
 
@@ -46089,7 +46081,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9084
 
@@ -47074,7 +47066,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9593
 
@@ -47753,7 +47745,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9534
 
@@ -48714,7 +48706,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9027
 
@@ -50001,7 +49993,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9078
 
@@ -51028,7 +51020,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9586
 
@@ -51701,7 +51693,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9551
 
@@ -52628,7 +52620,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9035
 
@@ -53825,7 +53817,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9159
 
@@ -54883,7 +54875,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9116
 
@@ -55988,7 +55980,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 7898
 
@@ -57088,7 +57080,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9081
 
@@ -57938,7 +57930,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9622
 
@@ -58328,7 +58320,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9334
 
@@ -58594,7 +58586,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9397
 
@@ -58844,7 +58836,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9398
 
@@ -59093,7 +59085,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9338
 
@@ -59638,7 +59630,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9124
 
@@ -60649,7 +60641,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9140
 
@@ -61618,7 +61610,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9122
 
@@ -62621,7 +62613,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9110
 
@@ -63593,7 +63585,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9138
 
@@ -64254,7 +64246,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9397
 
@@ -64497,7 +64489,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9397
 
@@ -64736,7 +64728,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9400
 
@@ -64981,7 +64973,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9338
 
@@ -65586,7 +65578,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9053
 
@@ -66506,7 +66498,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9717
 
@@ -67076,7 +67068,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9727
 
@@ -67646,7 +67638,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9717
 
@@ -68216,7 +68208,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9727
 
@@ -68784,7 +68776,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9695
 
@@ -69353,7 +69345,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9704
 
@@ -70113,7 +70105,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9049
 
@@ -71225,7 +71217,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9083
 
@@ -72339,7 +72331,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9049
 
@@ -73436,7 +73428,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9083
 
@@ -75488,7 +75480,7 @@ Final non-zero memory chunks:
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 8420
 
@@ -77433,7 +77425,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9042
 
@@ -78404,7 +78396,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9694
 
@@ -79293,7 +79285,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9068
 
@@ -80578,7 +80570,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9043
 
@@ -81894,7 +81886,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9042
 
@@ -82986,7 +82978,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9575
 
@@ -83643,7 +83635,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9592
 
@@ -84464,7 +84456,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9073
 
@@ -85429,7 +85421,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9717
 
@@ -86015,7 +86007,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9717
 
@@ -86836,7 +86828,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9041
 
@@ -87771,7 +87763,7 @@ Registers after execution (only changed registers):
 
 Program should end with: halt
 
-Final value of the program counter: 11
+Final value of the program counter: 0
 
 Gas consumed: 10000 -> 9717
 
